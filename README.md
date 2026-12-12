@@ -22,7 +22,7 @@ B.Sc. Data Science student exploring the intersection of data, software, and cre
 
 ## About
 
-I am an undergraduate **B.Sc. Data Science** student at the **University of Mumbai**, based in India. I am actively building my technical foundations across data science, software development, AI workflows, and practical engineering—mostly by taking an idea from a rough question to a finished implementation, inspecting how it actually works under the hood, debugging what breaks, and refining the presentation until it feels intentional.
+I am an undergraduate **B.Sc. Data Science** student at the **RPIHM, Vasai** which is Affiliated to **University of Mumbai**, based in India. I am actively building my technical foundations across data science, software development, AI workflows, and practical engineering—mostly by taking an idea from a rough question to a finished implementation, inspecting how it actually works under the hood, debugging what breaks, and refining the presentation until it feels intentional.
 
 I care equally about analytical rigor and thoughtful visual communication: understanding a problem honestly, and building work clean enough that someone enjoys exploring it.
 
