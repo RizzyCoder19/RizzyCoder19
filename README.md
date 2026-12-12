@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<h1>UMAR KHAN</h1>
+<h1>KHAN UMAR</h1>
 
 *Data &middot; Code &middot; Curiosity.*
 
