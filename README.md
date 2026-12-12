@@ -1,22 +1,20 @@
-<div align="center">
-
-<a href="./assets/umar-portrait.svg">
+<a href="./assets/umar-hero.png">
   <img
-    src="./assets/umar-portrait-draw.gif"
-    alt="Particle-driven portrait of Umar Khan formed from white micro-particles settling into portrait tones on obsidian"
-    width="340"
+    src="./assets/umar-hero.gif"
+    alt="Full-width particle-driven editorial portrait of Umar Khan emerging on obsidian (#0B090B) alongside Data, Code, Curiosity typography"
+    width="100%"
   />
 </a>
 
 <br />
 
-# UMAR KHAN
+<div align="center">
+
+<h1>UMAR KHAN</h1>
 
 *Data &middot; Code &middot; Curiosity.*
 
-<sub>STUDENT &nbsp;/&nbsp; BUILDER &nbsp;/&nbsp; ALWAYS LEARNING</sub>
-
-A B.Sc. Data Science student at the University of Mumbai exploring the intersection of data, software, and creative engineering.
+B.Sc. Data Science student exploring the intersection of data, software, and creative engineering.
 
 </div>
 
@@ -24,57 +22,73 @@ A B.Sc. Data Science student at the University of Mumbai exploring the intersect
 
 ## About
 
-I am an undergraduate **B.Sc. Data Science** student at the **University of Mumbai**, based in India. I am still building my technical foundations—mostly by taking ideas all the way from a rough note to a working project, breaking things, auditing what actually happens under the hood, and refining the details until the result feels intentional.
+I am an undergraduate **B.Sc. Data Science** student at the **University of Mumbai**, based in India. I am actively building my technical foundations across data science, software development, AI workflows, and practical engineering—mostly by taking an idea from a rough question to a finished implementation, inspecting how it actually works under the hood, debugging what breaks, and refining the presentation until it feels intentional.
 
-I care about both the analytical side and the human side of software: understanding a problem clearly, and presenting the work cleanly enough that someone actually wants to explore it.
+I care equally about analytical rigor and thoughtful visual communication: understanding a problem honestly, and building work clean enough that someone enjoys exploring it.
 
 ---
 
-## Current Focus
+## Currently
 
-| Area | Focus |
-| :--- | :--- |
-| **LEARNING** | Core statistics, data analysis, algorithms, and stronger software engineering habits |
-| **BUILDING** | Data-driven web applications, academic research presentations, and interactive interfaces |
-| **EXPLORING** | Practical AI workflows, agentic development with active human review, and creative graphics on the web |
+**LEARNING** — Core statistics, Python data analysis, algorithms, and software engineering fundamentals.
+
+**BUILDING** — Academic data projects, full-stack web applications, and interactive visual experiences.
+
+**EXPLORING** — Practical AI workflows, agentic development with active human review, and creative web graphics.
 
 ---
 
 ## Selected Work
 
-### [Field-Project](https://github.com/RizzyCoder19/Field-Project) &nbsp;&middot;&nbsp; <sub>[Live Demo](https://fieldprojects.vercel.app)</sub>
-A data science research project accompanied by an interactive web presentation focused on clear visual communication of findings.
+### [Field-Project](https://github.com/RizzyCoder19/Field-Project) &nbsp;&middot;&nbsp; [Live Portal](https://fieldprojects.vercel.app)
+Academic data science research investigating seasonal disease patterns across **237 consecutive surveillance weeks (2022–2026)** using Government of India NCDC/IDSP outbreak bulletins and **809 verified outbreak records**. Includes a multi-phase Python data pipeline, data-source provenance and verification audits, and an interactive **Next.js, React, D3, and GSAP** presentation.
 
-### [DAA-Research](https://github.com/RizzyCoder19/DAA-Research) &nbsp;&middot;&nbsp; <sub>[Live Demo](https://daaresearch.vercel.app)</sub>
-An academic research presentation exploring recursive analysis and algorithm design through dynamic slides and visual storytelling. Built with React, TypeScript, Vite, Tailwind CSS, `d3-hierarchy`, GSAP, Lenis, and Motion.
+### [DAA-Research](https://github.com/RizzyCoder19/DAA-Research) &nbsp;&middot;&nbsp; [Live Experience](https://daaresearch.vercel.app)
+An academic exploration of recursive algorithms and algorithm design paradigms, presented as interactive visual storytelling built with **React, TypeScript, Vite, Tailwind CSS, `d3-hierarchy`, GSAP, Lenis, and Motion**.
 
 ### [college_erp](https://github.com/RizzyCoder19/college_erp)
-A full-stack academic and administrative resource planning application under active development with Next.js, React, TypeScript, Prisma (`@prisma/client`), and Supabase (`@supabase/supabase-js`).
+A full-stack academic and administrative resource planning web application (`CampusOS`) under active development with **Next.js, React, TypeScript, Prisma, Supabase, and Tailwind CSS**.
 
-### [GHELI — Public Case Study](https://github.com/RizzyCoder19/gheli-case-study)
-A public engineering case study documenting a twelve-chapter interactive web experience combining Three.js / React Three Fiber 3D environments, Canvas 2D graphics, GSAP choreography, and a seamless audio crossfade state machine. *The original source repository and personal assets remain private.*
+### [gheli-case-study](https://github.com/RizzyCoder19/gheli-case-study)
+Public engineering case study documenting **GHELI**—a twelve-chapter interactive digital experience spanning real-time WebGL scenes, Canvas 2D generative systems, GSAP choreography, and a crossfaded audio architecture. *The original source repository and personal media remain private.*
 
-### [Portfolio](https://github.com/RizzyCoder19/Portfolio) &nbsp;&middot;&nbsp; <sub>[Live Preview](https://portfolio-five-pi-iuygrp3c83.vercel.app)</sub>
-A clean personal portfolio foundation built with Next.js 15, React 19, TypeScript, Tailwind CSS v4, and automated lint/typecheck/format scripts.
+### [Portfolio](https://github.com/RizzyCoder19/Portfolio)
+A clean personal portfolio foundation built with **Next.js, React, TypeScript, Tailwind CSS, GSAP, Motion, and Lenis**, structured around reusable primitives and automated lint, typecheck, and build verification.
 
 ---
 
 ## Technical Interests
 
-| Area | Tools Used in Projects |
-| :--- | :--- |
-| **DATA & ANALYSIS** | Python, Pandas, NumPy, SciPy, Jupyter, D3 (`d3-hierarchy`) |
-| **WEB & APPLICATION DEVELOPMENT** | JavaScript, TypeScript, React, Next.js, Tailwind CSS, Prisma, Supabase |
-| **CREATIVE ENGINEERING** | Three.js, React Three Fiber, Drei, GLSL, GSAP, Motion, Lenis, HTML5 Canvas 2D |
-| **TOOLS** | Git, GitHub, Node.js, Vite, Vercel |
+| Domain | Used in Projects | Currently Strengthening |
+| :--- | :--- | :--- |
+| **DATA & ANALYSIS** | Python, Pandas, NumPy, SciPy, Jupyter, D3 (`d3-hierarchy`) | Inferential statistics, time-series modeling, data validation |
+| **WEB & APPLICATION** | JavaScript, TypeScript, React, Next.js, Tailwind CSS, Prisma, Supabase | Full-stack architecture, database modeling, system design |
+| **CREATIVE ENGINEERING** | Three.js, React Three Fiber, Drei, GLSL, GSAP, Motion, Lenis, HTML5 Canvas | Spatial motion choreography, shader fundamentals, WebGL optimization |
+| **TOOLING & DELIVERY** | Git, GitHub, Node.js, Vite, Vercel | GitHub Actions, testing workflows, reproducible environments |
 
-*Many of these projects were built iteratively by directing, auditing, and correcting agentic AI tools while actively learning the underlying code, architecture, and trade-offs. Listing a tool here reflects project experience rather than mastery.*
+> I build iteratively with AI-assisted tools, while reviewing implementations, correcting issues, and learning the underlying concepts. I value understanding what I publish rather than presenting generated work as independent expertise.
+
+---
+
+## The Contribution Trail
+
+Generated from my live GitHub contribution calendar in an obsidian, burgundy, and champagne palette.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RizzyCoder19/RizzyCoder19/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RizzyCoder19/RizzyCoder19/output/github-snake.svg" />
+  <img
+    alt="Contribution snake animation generated from RizzyCoder19's real GitHub contribution calendar"
+    src="https://raw.githubusercontent.com/RizzyCoder19/RizzyCoder19/output/github-snake-dark.svg"
+    width="100%"
+  />
+</picture>
 
 ---
 
 ## Beyond the Terminal
 
-Outside coursework and code editors, I am drawn to visual storytelling, interactive experiences, clean editorial typography, and learning simply by trying ideas out in small experiments.
+Outside coursework and code editors, I am drawn to visual storytelling, interactive web experiences, editorial typography, and learning by testing ideas directly in small experiments.
 
 ---
 
@@ -84,6 +98,6 @@ Outside coursework and code editors, I am drawn to visual storytelling, interact
 
 **[github.com/RizzyCoder19](https://github.com/RizzyCoder19)**
 
-<sub>Static portrait fallback: [`assets/umar-portrait.svg`](./assets/umar-portrait.svg) &middot; [`assets/umar-portrait.png`](./assets/umar-portrait.png)</sub>
+<sub>Static hero fallback: [`assets/umar-hero.png`](./assets/umar-hero.png) &middot; [`assets/umar-portrait.svg`](./assets/umar-portrait.svg)</sub>
 
 </div>
