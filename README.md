@@ -1,7 +1,7 @@
 <a href="./assets/umar-hero.png">
   <img
     src="./assets/umar-hero.gif"
-    alt="Full-width particle-driven editorial portrait of Umar Khan emerging on obsidian (#0B090B) alongside Data, Code, Curiosity typography"
+    alt="Full-width particle-painted monochrome portrait of Umar Khan on obsidian (#0B090B) alongside UMAR KHAN — Data, Code, Curiosity typography"
     width="100%"
   />
 </a>
@@ -10,11 +10,11 @@
 
 <div align="center">
 
-<h1>KHAN UMAR</h1>
+<h1>UMAR KHAN</h1>
 
 *Data &middot; Code &middot; Curiosity.*
 
-B.Sc. Data Science student exploring the intersection of data, software, and creative engineering.
+Building a foundation in data science and software engineering through practical projects, experimentation, and continuous learning.
 
 </div>
 
@@ -22,57 +22,52 @@ B.Sc. Data Science student exploring the intersection of data, software, and cre
 
 ## About
 
-I am an undergraduate **B.Sc. Data Science** student at the **RPIHM, Vasai** which is Affiliated to **University of Mumbai**, based in India. I am actively building my technical foundations across data science, software development, AI workflows, and practical engineering—mostly by taking an idea from a rough question to a finished implementation, inspecting how it actually works under the hood, debugging what breaks, and refining the presentation until it feels intentional.
-
-I care equally about analytical rigor and thoughtful visual communication: understanding a problem honestly, and building work clean enough that someone enjoys exploring it.
+I am a **B.Sc. Data Science** student at **RPIHM, Vasai** (**University of Mumbai**), focused on data analysis, software development, and creative engineering. I learn primarily by building and evaluating real projects—taking a question from raw data or an interface idea to a working implementation, inspecting how it behaves underneath, and refining both the logic and its presentation.
 
 ---
 
-## Currently
+## Current Direction
 
-**LEARNING** — Core statistics, Python data analysis, algorithms, and software engineering fundamentals.
+**LEARNING** &nbsp;&mdash;&nbsp; Python and programming fundamentals &middot; SQL and database concepts &middot; Statistics and data analysis &middot; Software engineering foundations
 
-**BUILDING** — Academic data projects, full-stack web applications, and interactive visual experiences.
+**BUILDING** &nbsp;&mdash;&nbsp; Data-oriented applications &middot; Full-stack prototypes &middot; Interactive web experiences
 
-**EXPLORING** — Practical AI workflows, agentic development with active human review, and creative web graphics.
+**EXPLORING** &nbsp;&mdash;&nbsp; AI-assisted development &middot; Data visualization &middot; Algorithms and analytical problem-solving
 
 ---
 
 ## Selected Work
 
-### [Field-Project](https://github.com/RizzyCoder19/Field-Project) &nbsp;&middot;&nbsp; [Live Portal](https://fieldprojects.vercel.app)
-Academic data science research investigating seasonal disease patterns across **237 consecutive surveillance weeks (2022–2026)** using Government of India NCDC/IDSP outbreak bulletins and **809 verified outbreak records**. Includes a multi-phase Python data pipeline, data-source provenance and verification audits, and an interactive **Next.js, React, D3, and GSAP** presentation.
+### 1. [Field-Project](https://github.com/RizzyCoder19/Field-Project) &nbsp;&middot;&nbsp; [Live Portal](https://fieldprojects.vercel.app)
+**Data Science & Surveillance Analysis** — Academic research investigating seasonal disease patterns across **237 consecutive surveillance weeks (2022–2026)** from Government of India NCDC/IDSP outbreak bulletins and **809 verified outbreak records**. Combines a multi-phase Python data pipeline and provenance verification audits with an interactive **Next.js, React, D3, and GSAP** presentation.
 
-### [DAA-Research](https://github.com/RizzyCoder19/DAA-Research) &nbsp;&middot;&nbsp; [Live Experience](https://daaresearch.vercel.app)
-An academic exploration of recursive algorithms and algorithm design paradigms, presented as interactive visual storytelling built with **React, TypeScript, Vite, Tailwind CSS, `d3-hierarchy`, GSAP, Lenis, and Motion**.
+### 2. [DAA-Research](https://github.com/RizzyCoder19/DAA-Research) &nbsp;&middot;&nbsp; [Live Experience](https://daaresearch.vercel.app)
+**Algorithmic Exploration** — An academic study of recursive algorithms and algorithm design paradigms translated into interactive visual storytelling using **React, TypeScript, Vite, Tailwind CSS, `d3-hierarchy`, GSAP, Lenis, and Motion**.
 
-### [college_erp](https://github.com/RizzyCoder19/college_erp)
-A full-stack academic and administrative resource planning web application (`CampusOS`) under active development with **Next.js, React, TypeScript, Prisma, Supabase, and Tailwind CSS**.
+### 3. [college_erp / CampusOS](https://github.com/RizzyCoder19/college_erp)
+**Full-Stack Prototype** — An academic and administrative resource-planning web prototype under active development with **Next.js, React, TypeScript, Prisma, Supabase, and Tailwind CSS** *(not an institutionally deployed ERP)*.
 
-### [gheli-case-study](https://github.com/RizzyCoder19/gheli-case-study)
-Public engineering case study documenting **GHELI**—a twelve-chapter interactive digital experience spanning real-time WebGL scenes, Canvas 2D generative systems, GSAP choreography, and a crossfaded audio architecture. *The original source repository and personal media remain private.*
+### 4. [gheli-case-study](https://github.com/RizzyCoder19/gheli-case-study)
+**Creative Engineering Case Study** — Architectural breakdown of **GHELI**, a twelve-chapter interactive digital experience spanning WebGL scenes, Canvas 2D generative systems, GSAP choreography, and crossfaded audio. *The original source repository and personal media remain private.*
 
-### [Portfolio](https://github.com/RizzyCoder19/Portfolio)
-A clean personal portfolio foundation built with **Next.js, React, TypeScript, Tailwind CSS, GSAP, Motion, and Lenis**, structured around reusable primitives and automated lint, typecheck, and build verification.
+### 5. [Portfolio](https://github.com/RizzyCoder19/Portfolio)
+**Personal Web Foundation** — A clean portfolio foundation built with **Next.js, React, TypeScript, Tailwind CSS, GSAP, Motion, and Lenis**, structured around reusable primitives and automated lint, typecheck, and build verification.
 
 ---
 
 ## Technical Interests
 
-| Domain | Used in Projects | Currently Strengthening |
-| :--- | :--- | :--- |
-| **DATA & ANALYSIS** | Python, Pandas, NumPy, SciPy, Jupyter, D3 (`d3-hierarchy`) | Inferential statistics, time-series modeling, data validation |
-| **WEB & APPLICATION** | JavaScript, TypeScript, React, Next.js, Tailwind CSS, Prisma, Supabase | Full-stack architecture, database modeling, system design |
-| **CREATIVE ENGINEERING** | Three.js, React Three Fiber, Drei, GLSL, GSAP, Motion, Lenis, HTML5 Canvas | Spatial motion choreography, shader fundamentals, WebGL optimization |
-| **TOOLING & DELIVERY** | Git, GitHub, Node.js, Vite, Vercel | GitHub Actions, testing workflows, reproducible environments |
+**Used in projects** — Python, Pandas, NumPy, SciPy, Jupyter, D3 (`d3-hierarchy`), JavaScript, TypeScript, React, Next.js, Tailwind CSS, Prisma, Supabase, Three.js, React Three Fiber, GSAP, Motion, Lenis, HTML5 Canvas, Git, GitHub, Vite, Vercel.
 
-> I build iteratively with AI-assisted tools, while reviewing implementations, correcting issues, and learning the underlying concepts. I value understanding what I publish rather than presenting generated work as independent expertise.
+**Currently strengthening** — SQL and relational database design, inferential statistics, time-series analysis, data validation, and full-stack application architecture.
+
+**Exploring** — AI-assisted engineering with active code review, spatial motion choreography, WebGL optimization, and reproducible build workflows.
 
 ---
 
 ## The Contribution Trail
 
-Generated from my live GitHub contribution calendar in an obsidian, burgundy, and champagne palette.
+Generated from my live GitHub contribution calendar in a dark burgundy and champagne palette.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RizzyCoder19/RizzyCoder19/output/github-snake-dark.svg" />
@@ -88,7 +83,7 @@ Generated from my live GitHub contribution calendar in an obsidian, burgundy, an
 
 ## Beyond the Terminal
 
-Outside coursework and code editors, I am drawn to visual storytelling, interactive web experiences, editorial typography, and learning by testing ideas directly in small experiments.
+Outside coursework and code editors, I spend time exploring visual storytelling, interactive web mechanics, editorial typography, and small visual experiments that turn technical ideas into something tangible.
 
 ---
 
@@ -98,6 +93,6 @@ Outside coursework and code editors, I am drawn to visual storytelling, interact
 
 **[github.com/RizzyCoder19](https://github.com/RizzyCoder19)**
 
-<sub>Static hero fallback: [`assets/umar-hero.png`](./assets/umar-hero.png) &middot; [`assets/umar-portrait.svg`](./assets/umar-portrait.svg)</sub>
+<sub>[Static hero fallback](./assets/umar-hero.png)</sub>
 
 </div>
