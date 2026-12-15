@@ -50,7 +50,7 @@ I am a **B.Sc. Data Science** student at **RPIHM, Vasai** (**University of Mumba
 ### 4. [gheli-case-study](https://github.com/RizzyCoder19/gheli-case-study)
 **Creative Engineering Case Study** — Architectural breakdown of **GHELI**, a twelve-chapter interactive digital experience spanning WebGL scenes, Canvas 2D generative systems, GSAP choreography, and crossfaded audio. *The original source repository and personal media remain private.*
 
-### 5. [Portfolio](https://github.com/RizzyCoder19/Portfolio)
+### 5. [Portfolio](https://github.com/RizzyCoder19/Portfolio)  &nbsp;&middot;&nbsp; [Live experience](https://kaneportfolio.vercel.app)
 **Personal Web Foundation** — A clean portfolio foundation built with **Next.js, React, TypeScript, Tailwind CSS, GSAP, Motion, and Lenis**, structured around reusable primitives and automated lint, typecheck, and build verification.
 
 ---
